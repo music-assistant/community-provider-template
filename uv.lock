@@ -689,7 +689,7 @@ dev = [
     { name = "aiosendspin", extras = ["server"], specifier = "==11.0.0" },
     { name = "av", specifier = "==19.0.2" },
     { name = "codespell", specifier = "==2.4.3" },
-    { name = "music-assistant", git = "https://github.com/music-assistant/server?rev=2.11.0.dev2026112903" },
+    { name = "music-assistant", git = "https://github.com/music-assistant/server?rev=2.11.0.dev2026113003" },
     { name = "mypy", specifier = "==2.3.0" },
     { name = "pre-commit", specifier = "==4.6.2" },
     { name = "pytest", specifier = "==9.1.1" },
@@ -1452,7 +1452,7 @@ wheels = [
 [[package]]
 name = "music-assistant"
 version = "0.0.0"
-source = { git = "https://github.com/music-assistant/server?rev=2.11.0.dev2026112903#3b5c235999bd83dac7c520b4cd7450902f5d521f" }
+source = { git = "https://github.com/music-assistant/server?rev=2.11.0.dev2026113003#f4416ca6c5f4e7b8cb04efdab728b5052bfcc09d" }
 dependencies = [
     { name = "aiodns" },
     { name = "aiofiles" },
