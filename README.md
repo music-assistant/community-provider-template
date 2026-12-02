@@ -18,8 +18,8 @@ say exactly what is and is not accepted.
 A provider that talks to a music service is a good client of it: a throttler in front of its API,
 the cache for what repeats, no new requests while the service asks to wait, and no walking of the
 service's catalogue for one user action. The
-[developer guide of the server](https://github.com/music-assistant/server/blob/dev/DEVELOPMENT.md)
-explains this with the helpers that do it.
+[rules for providers that stream](https://contributors.music-assistant.io/providers/streaming-rules/)
+explain this with the helpers that do it.
 
 ## From template to a listed provider
 
@@ -49,13 +49,13 @@ Linux.
    `radio`, or for a plugin its main features such as `audio_source` or `scrobble`. It is for
    discovery only, such as the filters of the Marketplace; what the provider does always comes
    from its code. The
-   [developer documentation](https://developers.music-assistant.io/building-a-provider/) explains
-   how to build a provider.
+   [contributors site](https://contributors.music-assistant.io/providers/building-a-provider/)
+   explains how to build a provider.
 
    | Path | What it is |
    |---|---|
    | `my_service/__init__.py` | The provider. Its comments show where the real work goes. |
-   | `my_service/manifest.json` | Its type, domain, name, code owners and requirements ([all fields](https://github.com/music-assistant/server/blob/dev/DEVELOPMENT.md#%EF%B8%8F-manifest-file)). |
+   | `my_service/manifest.json` | Its type, domain, name, code owners and requirements ([all fields](https://contributors.music-assistant.io/providers/manifest/)). |
    | `my_service/strings.json` | Its texts in English: the name, the description and the labels of its settings. |
    | `my_service/translations/` | Its texts in other languages the server has, such as `nl.json`. |
    | `my_service/icon.svg` | Its icon. Optional, as are `icon_dark.svg` and `icon_monochrome.svg`. |
@@ -64,9 +64,10 @@ Linux.
    `_demo_plugin_provider` in
    [`music_assistant/providers`](https://github.com/music-assistant/server/tree/dev/music_assistant/providers))
    list every method you can implement. A provider that asks the user for a login or another value
-   adds a [setup flow](https://developers.music-assistant.io/setup-flows/). The provider runs inside
-   the user's server: it never blocks and never writes into its own folder, and its requirements
-   install next to the server's packages, so use the versions the server already has where you can.
+   adds a [setup flow](https://contributors.music-assistant.io/providers/setup-flows/). The
+   provider runs inside the user's server: it never blocks and never writes into its own folder,
+   and its requirements install next to the server's packages, so use the versions the server
+   already has where you can.
 4. **Run it.** Run the task **Run Music Assistant** (Terminal > Run Task) or `scripts/run.sh`, or
    press F5 to run it in the debugger. Open <http://localhost:8095>, create the first user, add
    your provider under Settings > Music sources and play a track in the web player; speakers in
@@ -101,7 +102,7 @@ needed. The registry looks for new releases once a night and offers each version
 it passes on: nightly, beta, and one per stable version such as stable 2.11. When a release fails,
 or a version stops loading on a channel, the registry opens an issue on its own repository that
 mentions you with the reason, and closes it by itself when a later release passes.
-[What the nightly test reports](https://developers.music-assistant.io/building-a-provider/#what-the-nightly-test-reports)
+[What the nightly test reports](https://contributors.music-assistant.io/providers/building-a-provider/#what-the-nightly-test-reports)
 has the details.
 
 ## The server version
