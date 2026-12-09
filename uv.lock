@@ -690,7 +690,7 @@ dev = [
     { name = "aiosendspin", extras = ["server"], specifier = "==13.0.0" },
     { name = "av", specifier = "==19.0.2" },
     { name = "codespell", specifier = "==2.4.3" },
-    { name = "music-assistant", git = "https://github.com/music-assistant/server?rev=2.11.0.dev2026120803" },
+    { name = "music-assistant", git = "https://github.com/music-assistant/server?rev=2.11.0.dev2026120903" },
     { name = "mypy", specifier = "==2.3.0" },
     { name = "pre-commit", specifier = "==4.6.2" },
     { name = "pytest", specifier = "==9.1.1" },
@@ -1453,7 +1453,7 @@ wheels = [
 [[package]]
 name = "music-assistant"
 version = "0.0.0"
-source = { git = "https://github.com/music-assistant/server?rev=2.11.0.dev2026120803#fb8bc3baf6868098e8166e6bc3c7b14feaf0418f" }
+source = { git = "https://github.com/music-assistant/server?rev=2.11.0.dev2026120903#622e4d77be130a6c9a39ea447f4bc60643691650" }
 dependencies = [
     { name = "aiodns" },
     { name = "aiofiles" },
@@ -1508,16 +1508,16 @@ wheels = [
 
 [[package]]
 name = "music-assistant-models"
-version = "1.1.260"
+version = "1.1.261"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyascii" },
     { name = "mashumaro" },
     { name = "orjson" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/d6/e3/f85eb5a1f643939760ac019158266836543fb1e13089175ec147e0477405/music_assistant_models-1.1.260.tar.gz", hash = "sha256:4c617327213a2408e396c65696eae2c1d8782785b35021958ba07cfe599568e1", size = 129502, upload-time = "2026-12-07T02:14:58.041Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/3b/25/12438aeee13efc69a10bdf76346346b2ca5cb64278719cbc4933c80224e8/music_assistant_models-1.1.261.tar.gz", hash = "sha256:ce222cbc2694ee2becc424bdffda3f360efbc226b4f4ae579ee5049bae80a756", size = 129483, upload-time = "2026-12-09T02:14:18.055Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/5b/31/d87ba8dc1ce8ede610a398c2846cda4481bcf3228d19c4d3ebb0fa75ebc7/music_assistant_models-1.1.260-py3-none-any.whl", hash = "sha256:a67ca5f5eeeadfdd58dabc1314056c4b3b702e66ba61e45834a085ec46acfb92", size = 93828, upload-time = "2026-12-07T02:14:57.099Z" },
+    { url = "https://files.pythonhosted.org/packages/b1/c5/c7c5bafb09df591d6cf723553cab7583368e237f2024d091ae4842b69ba7/music_assistant_models-1.1.261-py3-none-any.whl", hash = "sha256:739284d3eb0e796eb0966d47fe0b1e19d8ea6b3e95d6f93e60756cc044f22498", size = 93830, upload-time = "2026-12-09T02:14:17.058Z" },
 ]
 
 [[package]]
