@@ -38,7 +38,10 @@ have the full text.
 - Never block the event loop; wrap blocking calls in `asyncio.to_thread`.
 - Requirements in `manifest.json` are package names with version specifiers only, and come as
   wheels for the Python version and platform of the server: a package that only comes as source
-  cannot be installed.
+  cannot be installed. A package that few others use, such as one of the maintainer's own, has an
+  exact version (`my-package==1.2.3`) and is a single pure Python wheel.
+- `min_server_version` in `manifest.json`, such as `"2.12"`, says that a version needs that server
+  or a newer one; leave it out when the code works on every server the catalog checks.
 - `provides` in `manifest.json` is for discovery only, such as the filters of the Marketplace;
   what the provider does always comes from its code. A music provider lists the media types it
   offers whatever its config or account (`artist`, `album`, `track`, `playlist`, `radio`,
