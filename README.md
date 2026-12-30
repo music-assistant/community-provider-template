@@ -98,12 +98,17 @@ Linux.
    details.
 
 After admission, you release whenever you want: publish a GitHub release, and nothing else is
-needed. The registry looks for new releases once a night and offers each version to the channels
+needed. The registry looks for new releases every hour and offers each version to the channels
 it passes on: nightly, beta, and one per stable version such as stable 2.11. When a release fails,
 or a version stops loading on a channel, the registry opens an issue on its own repository that
 mentions you with the reason, and closes it by itself when a later release passes.
 [What the nightly test reports](https://contributors.music-assistant.io/providers/building-a-provider/#what-the-nightly-test-reports)
 has the details.
+
+When a version needs a newer server, add `"min_server_version": "2.12"` to `manifest.json`: older
+servers then keep the version they have.
+[A version for newer servers only](https://contributors.music-assistant.io/providers/building-a-provider/#a-version-for-newer-servers-only)
+also says how to publish a fix for them next to it.
 
 ## The server version
 
