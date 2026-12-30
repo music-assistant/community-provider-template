@@ -22,8 +22,9 @@ release.
 - replaces or wraps code of the server, or of a provider that ships with it, while it runs;
 - uses internal code of the server, or of a provider that ships with it: a name that starts with
   an underscore, such as `mass.players._handle_cmd_stop`. Names the provider's own classes define
-  or inherit, such as `self._attr_name`, are fine. When a public function is missing, ask for it in
-  a [feature request](https://github.com/music-assistant/support/discussions/categories/feature-requests-and-ideas);
+  or inherit, such as `self._attr_name`, are fine. A registry maintainer can allow it for one
+  provider. When a public function is missing, ask for it in a
+  [feature request](https://github.com/music-assistant/support/discussions/categories/feature-requests-and-ideas);
 - mainly exists to load other providers, or third-party lists of sources;
 - writes into the provider's own folder.
 
