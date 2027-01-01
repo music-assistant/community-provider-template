@@ -702,7 +702,7 @@ dev = [
     { name = "aiosendspin", extras = ["server"], specifier = "==14.0.2" },
     { name = "av", specifier = "==19.0.2" },
     { name = "codespell", specifier = "==2.4.3" },
-    { name = "music-assistant", git = "https://github.com/music-assistant/server?rev=2.12.0b4" },
+    { name = "music-assistant", git = "https://github.com/music-assistant/server?rev=2.12.0.dev2027010103" },
     { name = "mypy", specifier = "==2.3.0" },
     { name = "pre-commit", specifier = "==4.6.2" },
     { name = "pytest", specifier = "==9.1.1" },
@@ -1519,7 +1519,7 @@ wheels = [
 [[package]]
 name = "music-assistant"
 version = "0.0.0"
-source = { git = "https://github.com/music-assistant/server?rev=2.12.0b4#acfc83fb27b94d37753fe1f61981a27d304a55f7" }
+source = { git = "https://github.com/music-assistant/server?rev=2.12.0.dev2027010103#c15e91ae79a9a9ce956c1f6e52e055388af56d83" }
 dependencies = [
     { name = "aiodns" },
     { name = "aiofiles" },
@@ -1550,6 +1550,7 @@ dependencies = [
     { name = "music-assistant-frontend" },
     { name = "music-assistant-models" },
     { name = "mutagen" },
+    { name = "noiseprotocol" },
     { name = "numpy" },
     { name = "orjson" },
     { name = "pillow" },
